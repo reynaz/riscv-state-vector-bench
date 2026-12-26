@@ -1,0 +1,14 @@
+# Compiled programs
+bin/
+*.o
+*.ko
+
+# Run directories of the simulators
+round_c_arch_sim/logs/
+round_c_arch_sim/gem5/m5out/
+
+# Archives written by benchmark/run_benchmarks.sh
+*.tgz
+
+__pycache__/
+.DS_Store
